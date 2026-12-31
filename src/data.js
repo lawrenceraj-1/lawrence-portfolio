@@ -7,7 +7,6 @@ export const PROFICIENT = []   // move skills here once you are confident
 export const LEARNING = ['Python','SQL','Pandas','NumPy','Excel','Power BI','Data Cleaning','Data Visualization','HTML','CSS','JavaScript']
 // image: '/shot.png', repo: 'https://...', demo: 'https://...'
 export const PROJECTS = [
- {title:'Superstore Sales Analysis',text:'Retail sales analysis on the Superstore sample dataset: exploratory analysis, sales performance, regions, products and business insights.',stack:'Python, SQL, Excel, Power BI',metrics:[['Revenue','$2.30M'],['Profit','$286K'],['Orders','5,009'],['Customers','793']]},
  {title:'DATA MIND AI',dev:true,text:'An AI-powered app to analyze datasets. Planned: dataset upload, data profiling, natural language questions, visualization and automated reports.',stack:'Python, AI, Data Visualization'},
  {title:'Automated Business Reporting',dev:true,text:'A Python reporting tool. Planned: data cleaning, Excel automation, report generation and business summaries.',stack:'Python, Pandas, Excel'}]
 export const SERVICES = [
